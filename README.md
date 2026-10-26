@@ -7,7 +7,7 @@
 Die Simulation läuft in einem eigenen **Thread**. In jeder Runde bekommen alle Aktien einen neuen Zufallskurs. Danach entscheidet jeder Broker nach seiner Strategie, ob er kauft oder verkauft. Handeln darf ein Broker aber nur mit einem **aktiven Benutzerkonto**, und aktiv wird das Konto erst mit einem vollständigen Profil. Alle 10 Runden zeigt die Börse das Gesamtvermögen jedes Brokers an.
 Das Projekt übt **objektorientiertes Design** mit abstrakten Klassen, Vererbung, Polymorphie und Komposition, dazu **Multithreading** und **Unit-Tests mit JUnit 5**.
 
-![Klassendiagramm](src/BoerseKlassendiagramm.png)
+Das Klassendiagramm: [Klassendiagramm.pdf](Klassendiagramm.pdf)
 
 ## Funktionsumfang
 
@@ -79,6 +79,8 @@ Das Projekt übt **objektorientiertes Design** mit abstrakten Klassen, Vererbung
 ## Projektstruktur
 
 ```
+Klassendiagramm.png            # UML-Klassendiagramm (konto und boerse)
+Klassendiagramm.pdf
 src/
 ├── boerse/
 │   ├── Start.java             # Einstiegspunkt (main)
@@ -94,7 +96,6 @@ src/
 │   ├── Profil.java            # Vorname, Nachname, Geburtsdatum
 │   ├── BenutzerKontoTest.java
 │   └── ProfilTest.java
-├── BoerseKlassendiagramm.png
 └── module-info.java
 ```
 
